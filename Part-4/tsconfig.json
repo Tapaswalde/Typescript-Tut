@@ -1,0 +1,16 @@
+{
+  
+  "compilerOptions": {
+    // File Layout
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    "module": "commonjs",
+    "target": "esnext",
+    "types": [],
+
+    "declaration": true,
+    "strict": true,
+  
+  }
+}
